@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "taunahi",
+  "version": "1.0.0",
+  "name": "Taunahi Fishing",
+  "description": "Auto fishing mod",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/taunahi/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.TaunahiRebuildMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
